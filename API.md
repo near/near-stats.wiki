@@ -9,23 +9,26 @@
 * ```mainnet```
 
 # Endpoints
-## ```/apps```
+## Apps
+### ```/apps```
 _App Information_
 
-## ```/apps/accounts/total```
+### ```/apps/accounts/total```
 _Total new accounts per day (cumulative)_
 
-## ```/apps/accounts/growth```
+### ```/apps/accounts/growth```
 _Total new accounts per day (cumulative), starting from 0_
 
-## ```/apps/accounts/summary```
+### ```/apps/accounts/summary```
 _Summary per app - the past 30, 60 & 90 days_
 
-## ```/apps/accounts/daily```
+### ```/apps/accounts/daily```
 _Total new accounts per day_
 
-## ```/accounts/total```
+## Accounts
 
-## ```/accounts/growth```
+### ```/accounts/total```
 
-## ```/accounts/daily```
+### ```/accounts/growth```
+
+### ```/accounts/daily```
