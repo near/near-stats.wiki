@@ -21,13 +21,6 @@ _Total new accounts per day (cumulative)_
 * ```end``` - End Date
 * ```limit``` - Number of apps to return, ordered by highest accounts
 
-#### Sample Output
-```json
-[
-{"collected_for_day":"1/1/21", "total_accounts":123456},
-{"collected_for_day":"1/2/21", "total_accounts":234567},
-]
-```
   
 ### ```/apps/accounts/growth```
 _Total new accounts per day (cumulative), starting from 0_
@@ -39,7 +32,12 @@ _Total new accounts per day (cumulative), starting from 0_
 
 #### Sample Output
 ```json
-
+[
+{"collected_for_day":"1/1/21", "app_id": "app_1", "total_accounts":0},
+{"collected_for_day":"1/1/21", "app_id": "app_2", "total_accounts":0},
+{"collected_for_day":"1/2/21", "app_id": "app_1", "total_accounts":123},
+{"collected_for_day":"1/2/21", "app_id": "app_2", "total_accounts":234},
+]
 ```
 
 ### ```/apps/accounts/summary```
@@ -72,6 +70,14 @@ _Total new accounts per day_
 #### Parameters
 * ```start``` - Start Date
 * ```end``` - End Date
+
+#### Sample Output
+```json
+[
+{"collected_for_day":"1/1/21", "total_accounts":123456},
+{"collected_for_day":"1/2/21", "total_accounts":234567},
+]
+```
 
 ### ```/accounts/growth```
 
