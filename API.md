@@ -64,6 +64,10 @@ _Summary per app - the past 30, 60 & 90 days_
 ### ```/apps/accounts/daily```
 _Total new accounts per day_
 
+#### Parameters
+* ```start``` - Start Date
+* ```end``` - End Date
+
 #### Sample Output
 ```json
 [
@@ -72,15 +76,6 @@ _Total new accounts per day_
 {"collected_for_day":"1/2/21", "app_id": "app_1", "total_accounts":6},
 {"collected_for_day":"1/2/21", "app_id": "app_2", "total_accounts":50},
 ]
-```
-
-#### Parameters
-* ```start``` - Start Date
-* ```end``` - End Date
-
-#### Sample Output
-```json
-
 ```
 
 ## Accounts
@@ -104,8 +99,24 @@ _Total new accounts per day_
 * ```start``` - Start Date
 * ```end``` - End Date
 
+#### Sample Output
+```json
+[
+{"collected_for_day":"1/1/21", "total_accounts":0},
+{"collected_for_day":"1/2/21", "total_accounts":1234},
+]
+```
+
 ### ```/accounts/daily```
 
 #### Parameters
 * ```start``` - Start Date
 * ```end``` - End Date
+
+#### Sample Output
+```json
+[
+{"collected_for_day":"1/1/21", "total_accounts":234},
+{"collected_for_day":"1/2/21", "total_accounts":123},
+]
+```
