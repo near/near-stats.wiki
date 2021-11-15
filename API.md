@@ -16,48 +16,71 @@ _App Information_
 ### ```/apps/accounts/total```
 _Total new accounts per day (cumulative)_
   
-Parameters:
+#### Parameters
 * ```start``` - Start Date
 * ```end``` - End Date
 * ```limit``` - Number of apps to return, ordered by highest accounts
 
+#### Sample Output
+```json
+[
+{"collected_for_day":"1/1/21", "total_accounts":123456},
+{"collected_for_day":"1/2/21", "total_accounts":234567},
+]
+```
+  
 ### ```/apps/accounts/growth```
 _Total new accounts per day (cumulative), starting from 0_
-
-Parameters:
+  
+#### Parameters
 * ```start``` - Start Date
 * ```end``` - End Date
 * ```limit``` - Number of apps to return, ordered by highest accounts
+
+#### Sample Output
+```json
+
+```
 
 ### ```/apps/accounts/summary```
 _Summary per app - the past 30, 60 & 90 days_
-* ```limit``` - Number of apps to return, ordered by highest accounts
 
-Parameters:
+#### Parameters
+* ```limit``` - Number of apps to return, ordered by highest accounts
 * ```date``` - Effective Date
+
+#### Sample Output
+```json
+
+```
 
 ### ```/apps/accounts/daily```
 _Total new accounts per day_
 
-Parameters:
+#### Parameters
 * ```start``` - Start Date
 * ```end``` - End Date
+
+#### Sample Output
+```json
+
+```
 
 ## Accounts
 ### ```/accounts/total```
 
-Parameters:
+#### Parameters
 * ```start``` - Start Date
 * ```end``` - End Date
 
 ### ```/accounts/growth```
 
-Parameters:
+#### Parameters
 * ```start``` - Start Date
 * ```end``` - End Date
 
 ### ```/accounts/daily```
 
-Parameters:
+#### Parameters
 * ```start``` - Start Date
 * ```end``` - End Date
