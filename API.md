@@ -11,7 +11,7 @@
 # Endpoints
 ## Apps
 ### ```/apps```
- NEAR Ecosystem App Information
+_ NEAR Ecosystem App Information_
 #### [Source](https://github.com/near/ecosystem)
 
 ### ```/apps/accounts/total```
