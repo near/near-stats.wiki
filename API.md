@@ -4,14 +4,15 @@
 ## ```api_version``` Options
 * ```v1```
 
-## Network Options
+## ```network``` Options
 * ```testnet```  
 * ```mainnet```
 
 # Endpoints
 ## Apps
 ### ```/apps```
-_App Information_
+ NEAR Ecosystem App Information
+#### [Source](https://github.com/near/ecosystem)
 
 ### ```/apps/accounts/total```
 _Total new accounts per day (cumulative)_
