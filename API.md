@@ -1,31 +1,31 @@
-Everything API!
-
+## API Prefix
 ```/api/{api_version}/{network}/```
 
-## api_version options
+## ```api_version``` options
 * ```v1```
 
-## network options
+## Network Options
 * ```testnet```  
 * ```mainnet```
 
-## App Information
-```/apps```
+# Endpoints
+## ```/apps```
+_App Information_
 
-## Total account per day (cumulative) (since the beginning of time)
-```/apps/accounts/total```
+## ```/apps/accounts/total```
+_Total new accounts per day (cumulative)_
 
-## Total new accounts per day (cumulative), starting from 0
-```/apps/accounts/growth```
+## ```/apps/accounts/growth```
+_Total new accounts per day (cumulative), starting from 0_
 
-## Summary per app - the past 30, 60 & 90 days
-```/apps/accounts/summary```
+## ```/apps/accounts/summary```
+_Summary per app - the past 30, 60 & 90 days_
 
-## Total new accounts per day
-```/apps/accounts/daily```
+## ```/apps/accounts/daily```
+_Total new accounts per day_
 
-```/accounts/total```
+## ```/accounts/total```
 
-```/accounts/growth```
+## ```/accounts/growth```
 
-```/accounts/daily```
+## ```/accounts/daily```
