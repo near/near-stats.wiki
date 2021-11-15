@@ -1,3 +1,4 @@
+# General
 ## API Prefix
 ```/api/{api_version}/{network}/```
 
@@ -8,6 +9,7 @@
 * ```testnet```  
 * ```mainnet```
 
+  
 # Endpoints
 ## Apps
 ### ```/apps```
@@ -86,6 +88,7 @@ _Total new accounts per day_
 ]
 ```
 
+  
 ## Accounts
 ### ```/accounts/total```
 #### [Source](https://github.com/near/near-analytics/blob/main/aggregations/db_tables/daily_new_accounts_count.py)
