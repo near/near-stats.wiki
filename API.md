@@ -58,7 +58,10 @@ _Summary per app - the past 30, 60 & 90 days_
 
 #### Sample Output
 ```json
-
+[
+{"date":"1/1/21", "app_id": "app_1", "total_accounts":0, "30_days_ago":100, "60_days_ago":200, "90_days_ago":300},
+{"date":"1/1/21", "app_id": "app_2", "total_accounts":0, "30_days_ago":50, "60_days_ago":150, "90_days_ago":250},
+]
 ```
 
 ### ```/apps/accounts/daily```
