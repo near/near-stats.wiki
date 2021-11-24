@@ -1,6 +1,7 @@
 # General
 ## API Prefix
 ```/api/{api_version}/{network}/```  
+  
 Example complete path: ```/api/v1/mainnet/apps/acounts/total```
 
 ## ```api_version``` Options
