@@ -1,6 +1,6 @@
 # General
 ## API Prefix
-```/api/{api_version}/{network}/```
+```/api/{api_version}/{network}/```  
 Example complete path ```http://stats.near.org/api/v1/mainnet/apps/acounts/total```
 
 ## ```api_version``` Options
