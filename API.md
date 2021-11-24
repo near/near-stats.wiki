@@ -4,7 +4,7 @@
 
 ## ```api_version``` Options
 * ```v0``` - Static data
-* ```v1```
+* ```v1``` - Live Data from [NEAR Analytics](https://github.com/near/near-analytics/)
 
 
 ## ```network``` Options
