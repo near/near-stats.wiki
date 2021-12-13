@@ -43,8 +43,11 @@ _Both components are passed the same data_
 
 
 ### Graph
+Both pieces of the graph are built using d3 and leverage the `.line()` and `.area()` functions. The charts use both `.line()` and `.area()`, with the `.area()` function drawing the area chart and the `.line()` function drawing the highlighted line at the top of the area. The charts use almost identical elements, with the exception being that the y-axis is scaled differently to fit `brushedAreaChart` in a taller space and the x-axis is scaled differently for `brushedAreaChart` based on the selection that is passed through `brushChart`.
 
 ### Features
+* **Tooltip** - The tooltip is implemented using the technique showcased on this [blocks example](https://bl.ocks.org/fabiomainardi/3976176cb36e718a608f). It uses an overlay rectangle to collect the hover value on the x-axis and then calculate the relevant position of the tooltip element (a combination of the `circle`, `rect`, and `text` elements) as well as the appropriate y-value to display. The tooltip is only relevant to the `current-data-line` as the prediction line is not meant to provide an exact value.
+
 
 ## Barchart
 Used for the following charts: 
