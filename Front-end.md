@@ -48,6 +48,8 @@ Both pieces of the graph are built using d3 and leverage the `.line()` and `.are
 ### Features
 * **Tooltip** - The tooltip is implemented using the technique showcased on this [blocks example](https://bl.ocks.org/fabiomainardi/3976176cb36e718a608f). It uses an overlay rectangle to collect the hover value on the x-axis and then calculate the relevant position of the tooltip element (a combination of the `circle`, `rect`, and `text` elements) as well as the appropriate y-value to display. The tooltip is only relevant to the `current-data-line` as the prediction line is not meant to provide an exact value.
 
+* **Goals** - The goals dropdown allows the user to add in goal lines to the graph. The user selects the value they want to set as the goal from the pre-determined list of values and the corresponding line will be added to the graph. The dropdown is set to allow multiple goals to be added to the chart
+
 
 ## Barchart
 Used for the following charts: 
@@ -77,6 +79,8 @@ The graph is built using d3 and leverages `rect` elements to create a stacked ba
 * **Tooltip** - The tooltip is implemented using the `setTooltip` prop, which is a react hook defined in _index.js_. On hover, the hook is passed an object which sets the content, location, and visibility of the tooltip. This then is passed to the `Tooltip` component in _index.js_ and sets the tooltip accordingly. The `Tooltip` element itself is defined in its own _tooltip.js_ component file.
 
 * **Label Switch** -  The label switch is defined in _Graphcard.js_ and is a customized version of [react-switch](https://yarnpkg.com/package/react-switch). On change, it utilizes the `handleLabel` function, which in turn uses the `setChecked` and `setLabel` react hooks. The `setLabel` hook controls the `label` variable, which is passed into the `Barchart` element via the `label_type` prop. As noted in the props section, this prop takes in either "Number" or "Percent", which controls with the growth label on the barchart displays as _+XX%_ or _+X,XXX_.
+
+* **Milestones** - The milestones dropdown allows the user to add in milestone markers to the graph. The user selects the value they want to set as the milestone from the pre-determined list of values and the corresponding line will be added to the graph. The dropdown is set to allow multiple milestones to be added to the chart
 
 ## Area Chart
 Used for the following charts: 
