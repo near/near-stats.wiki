@@ -49,18 +49,9 @@ The data processing for this graph involves sorting and filtering the data to sh
 The graph is built using d3 and leverages `rect` elements to create a stacked bar chart. Each stack consists of two elements - the `.pre-growth-bar`, which is all accounts created outside the comparison period, and the `.growth-bar`, which is all accounts created during the comparison period (in the last _XX_ number of days).
 
 ### Features
-* **Tooltip** - The tooltip is implemented using the `setTooltip` prop, which is a react hook defined in 
+* **Tooltip** - The tooltip is implemented using the `setTooltip` prop, which is a react hook defined in _index.js_. On hover, the hook is passed an object which sets the content, location, and visibility of the tooltip. This then is passed to the `Tooltip` component in _index.js_ and sets the tooltip accordingly. The `Tooltip` element itself is defined in its own _tooltip.js_ component file.
 
-* **MoveToFront** - The MoveToFront function:
-
-
-       d3.selection.prototype.moveToFront = function() {
-                return this.each(function(){
-                  this.parentNode.appendChild(this);
-                });
-              };
-
-    This function is used to combat the overlap in the Top 10 view. In order to prevent any of the top 10 apps from being hidden, the move to front function controls the group of elements pertaining to each app (this group has the `path`, `rect`, and `text` elements that make up the line and label). When the mouse hovers on any part of the group, the entire group is brought to the front of the svg, rendering it visible to the user and allowing them to view each one uninhibited. 
+* **Label Switch** -  The label switch is defined in _Graphcard.js_ and is a customized version of [react-switch](https://yarnpkg.com/package/react-switch). On change, it utilizes the `handleLabel` function, which in turn uses the `setChecked` and `setLabel` react hooks. The `setLabel` hook controls the `label` variable, which is passed into the `Barchart` element via the `label_type` prop. As noted in the props section, this prop takes in either "Number" or "Percent", which controls with the growth label on the barchart displays as _+XX%_ or _+X,XXX_.
 
 ## Area Chart
 Used for the following charts: 
