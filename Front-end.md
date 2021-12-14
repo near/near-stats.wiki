@@ -134,6 +134,8 @@ Used for the following charts:
 * ```dark_Mode``` - boolean toggling Dark Mode
 
 ### Data
+* ```data``` - [Source](https://github.com/datacult/near-stats/wiki/API#appsaccountssummary)
+* ```app_data``` - [Source](https://github.com/datacult/near-stats/wiki/API#apps-1)
 
 ### Table
 
