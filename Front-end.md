@@ -1,5 +1,5 @@
 # Structure
-## Layout
+# Layout
 
 ### Features
 #### mainnet/testnet
@@ -8,10 +8,10 @@
 
 #### dark mode
 
-## Graphcard
-
+# Graphcard
+## General Functionality
   
-# Visualization Components
+## Visualization Components
 ## Brushed Area Chart
  Used for the following charts: 
 * Total NEAR Accounts
@@ -81,6 +81,8 @@ The graph is built using d3 and leverages `rect` elements to create a stacked ba
 * **Label Switch** -  The label switch is defined in _Graphcard.js_ and is a customized version of [react-switch](https://yarnpkg.com/package/react-switch). On change, it utilizes the `handleLabel` function, which in turn uses the `setChecked` and `setLabel` react hooks. The `setLabel` hook controls the `label` variable, which is passed into the `Barchart` element via the `label_type` prop. As noted in the props section, this prop takes in either "Number" or "Percent", which controls with the growth label on the barchart displays as _+XX%_ or _+X,XXX_.
 
 * **Milestones** - The milestones dropdown allows the user to add in milestone markers to the graph. The user selects the value they want to set as the milestone from the pre-determined list of values and the corresponding line will be added to the graph. The dropdown is set to allow multiple milestones to be added to the chart
+
+* **Link to Apps** - Apps icons can open a new tab where the user can check the app website. The user needs to click on the app icon next to the name of it to deploy the website.
 
 ## Area Chart
 Used for the following charts: 
