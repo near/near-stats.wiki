@@ -11,7 +11,7 @@
 # Graphcard
   
 ## Visualization Components
-## Brushed Area Chart
+### Brushed Area Chart
  Used for the following charts: 
 * Total NEAR Accounts
 
