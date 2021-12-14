@@ -125,6 +125,13 @@ Used for the following charts:
 * Near App Momentum
 
 ### Props
+* ```account_data``` - dataset for datatable
+* ```app_data``` - dataset for logos and app names
+* ```name``` - header title for App column
+* ```accounts``` - header title for Total Accounts column
+* ```thirty``` - header title for last 30 days column
+* ```ninety``` - header title for last 90 days column
+* ```dark_Mode``` - boolean toggling Dark Mode
 
 ### Data
 
