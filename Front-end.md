@@ -138,5 +138,6 @@ Used for the following charts:
 * ```app_data``` - [Source](https://github.com/datacult/near-stats/wiki/API#apps-1)
 
 ### Table
+The table is built using Material-UI `Table` component using [this documentation](https://mui.com/components/tables/#main-content).
 
 ### Features
