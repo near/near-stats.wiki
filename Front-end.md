@@ -9,7 +9,6 @@
 #### dark mode
 
 # Graphcard
-## General Functionality
   
 ## Visualization Components
 ## Brushed Area Chart
@@ -146,3 +145,5 @@ The table is built using [Material-UI v.5.2.4](https://mui.com/)  `Table` compon
 ### Features
 * **Sorting** - Sorting allows the user to order the table based on the number of Total Accounts. The user clicks on the `Total Accounts` header to change the displayed order of the elements. 
 * **Link to Apps** - Apps icons can open a new tab where the user can check the app website. The user needs to click on the app icon next to the name of it to deploy the website.
+
+## Other Functionalities
