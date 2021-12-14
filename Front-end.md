@@ -136,8 +136,11 @@ Used for the following charts:
 ### Data
 * ```data``` - [Source](https://github.com/datacult/near-stats/wiki/API#appsaccountssummary)
 * ```app_data``` - [Source](https://github.com/datacult/near-stats/wiki/API#apps-1)
+The data shows all apps. 
 
 ### Table
-The table is built using Material-UI `Table` component using [this documentation](https://mui.com/components/tables/#main-content).
+The table is built using [Material-UI v.5.2.4](https://mui.com/)  `Table` component using [this documentation](https://mui.com/components/tables/#main-content). The table consists on two parts, one is the `Total Accounts` column with the total ammount of Accounts next to a growth bar, and the second part is the delta change during 30 and 60 days period of time.
 
 ### Features
+* **Sorting** - Sorting allows the user to order the table based on the number of Total Accounts. The user clicks on the `Total Accounts` header to change the displayed order of the elements. 
+* **Link to Apps** - Apps icons can open a new tab where the user can check the app website. The user needs to click on the app icon next to the name of it to deploy the website.
