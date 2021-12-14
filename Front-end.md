@@ -17,7 +17,7 @@
 
 _Note:_ This chart is made up of two components - _brushedAreaChart.js_ and _brushChart.js_. The _brushedAreaChart.js_ component controls the upper graph that zooms in and all of it's corresponding elements, while _brushChart.js_ controls the lower graph which manages the brush zoom feature. The code leverages the techniques laid out in this [brushChartChild](https://github.com/muratkemaldar/using-react-hooks-with-d3/blob/14-brush-2/src/BrushChartChild.js) and [brushChart](https://github.com/muratkemaldar/using-react-hooks-with-d3/blob/14-brush-2/src/BrushChart.js) example.
 
-### Props
+#### Props
 _brushedAreaChart.js_
 * ```data``` - dataset for actual values
 * ```prediction_data``` - dataset for predicted values
