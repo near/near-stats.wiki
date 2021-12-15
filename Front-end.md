@@ -1,19 +1,23 @@
-# Structure
-# Layout
+## Layout
 
-### Features
+_Need context here about the flexbox wrapping/mobile view_
+
+### Header
 #### mainnet/testnet dropdown
 
 #### Compare dropdown
 The compare dropdown allows the user to select between three periods of time (30, 60 or 90 days) that will affect each graph or table inside the graphcards.
 
 #### Dark mode switch
-The dark mode switch allows the user to change de UI of the page into dark mode or light mode. 
+The dark mode switch is a customized version of [react-switch](https://yarnpkg.com/package/react-switch) and allows the user to change the UI of the page into dark mode or light mode. It uses _theme.js_ to change the active scss theme in __colors.scss_, which then adjusts the styling across all the scss files.
+
+### Graphcard
+#### Props
+
+### Footer
 
 #### Report a Bug
 The report a bug button redirects the user to the [issues portal](https://github.com/datacult/near-stats/issues) on github. The user can submit any bugs issues or track features.
-
-# Graphcard
   
 ## Visualization Components
 ### Brushed Area Chart
@@ -31,7 +35,6 @@ _brushedAreaChart.js_
 * ```compare``` - value of compare time period in days (30, 60, 90)
 * ```goals``` - array taking values to set goals on graph
 * ```selection``` - array with two elements: the start date of the brush zoom period, and the end date of the brush zoom period 
-* ```dark``` - boolean toggling Dark Mode
 
 _brushChart.js_
 * ```data``` - dataset for actual values
@@ -68,7 +71,6 @@ Used for the following charts:
 * ```label_type``` - variable controlling whether each bar is labeled with a number or percent (takes either "Number" of "Percent")
 * ```goals``` - array taking values to set milestone markers on graph
 * ```setTooltip``` - react hook used to set the tooltips when hovering on each bar
-* ```dark``` - boolean toggling Dark Mode
 
 #### Data
 * ```data``` - [Source](https://github.com/datacult/near-stats/wiki/API#appsaccountssummary)
@@ -101,7 +103,6 @@ Used for the following charts:
 * ```compare``` - value of compare time period (30, 60, 90)
 * ```growth``` - boolean controlling whether the graph starts from 0
 * ```detail``` - boolean toggling Overview and Top 10
-* ```dark``` - boolean toggling Dark Mode
 
 #### Data
 * ```account_data``` - [Source](https://github.com/datacult/near-stats/wiki/API#accountstotal)
@@ -137,7 +138,6 @@ Used for the following charts:
 * ```accounts``` - header title for Total Accounts column
 * ```thirty``` - header title for last 30 days column
 * ```ninety``` - header title for last 90 days column
-* ```dark_Mode``` - boolean toggling Dark Mode
 
 #### Data
 * ```data``` - [Source](https://github.com/datacult/near-stats/wiki/API#appsaccountssummary)
