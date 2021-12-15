@@ -154,4 +154,4 @@ The table is built using [Material-UI v.5.2.4](https://mui.com/)  `Table` compon
 ## Other Functionalities
 
 ### Save screenshot
-Save screenshot allows the user to download a capture of the selected visualization. The user needs to click on the `Share Button` for the download to begin. 
+Save screenshot allows the user to download a capture of the selected visualization. The user needs to click on the `Share Button` for the download to begin. It uses a third party plug in called ´html2canvas´. For more information about it please check out the [documentation](https://html2canvas.hertzen.com/)
