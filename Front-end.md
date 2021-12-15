@@ -4,11 +4,14 @@
 ### Features
 #### mainnet/testnet dropdown
 
-#### compare dropdown
-
+#### Compare dropdown
+The compare dropdown allows the user to select between three periods of time (30, 60 or 90 dayas) that will affect each graph or table inside the graphcards.
 
 #### Dark mode switch
 The dark mode switch allows the user to change de UI of the page into dark mode or light mode. 
+
+#### Report a Bug
+The report a bug button redirects the user to the [issues portal](https://github.com/datacult/near-stats/issues) on github. The user can submit any bugs issues or track features.
 
 # Graphcard
   
