@@ -23,7 +23,7 @@ _brushedAreaChart.js_
 * ```prediction_data``` - dataset for predicted values
 * ```x``` - name of x-axis variable
 * ```y``` - name of y-axis variable
-* ```compare``` - value of compare time period (30, 60, 90)
+* ```compare``` - value of compare time period in days (30, 60, 90)
 * ```goals``` - array taking values to set goals on graph
 * ```selection``` - array with two elements: the start date of the brush zoom period, and the end date of the brush zoom period 
 * ```dark``` - boolean toggling Dark Mode
@@ -147,3 +147,6 @@ The table is built using [Material-UI v.5.2.4](https://mui.com/)  `Table` compon
 * **Link to Apps** - Apps icons can open a new tab where the user can check the app website. The user needs to click on the app icon next to the name of it to deploy the website.
 
 ## Other Functionalities
+
+### Save screenshot
+Save screenshot allows the user to download a capture of the selected visualization. The user needs to click on the `Share Button` for the download to begin. 
