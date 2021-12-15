@@ -2,12 +2,13 @@
 # Layout
 
 ### Features
-#### mainnet/testnet
+#### mainnet/testnet dropdown
 
 #### compare dropdown
 
-#### dark mode
 
+#### Dark mode switch
+The dark mode switch allows the user to change de UI of the page into dark mode or light mode. 
 
 # Graphcard
   
