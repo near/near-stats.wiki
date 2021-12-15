@@ -22,7 +22,7 @@ _brushedAreaChart.js_
 * ```data``` - dataset for actual values
 * ```prediction_data``` - dataset for predicted values
 * ```x``` - name of x-axis variable
-* ```y``` - name of x-axis variable
+* ```y``` - name of y-axis variable
 * ```compare``` - value of compare time period (30, 60, 90)
 * ```goals``` - array taking values to set goals on graph
 * ```selection``` - array with two elements: the start date of the brush zoom period, and the end date of the brush zoom period 
@@ -31,7 +31,7 @@ _brushedAreaChart.js_
 _brushChart.js_
 * ```data``` - dataset for actual values
 * ```x``` - name of x-axis variable
-* ```y``` - name of x-axis variable
+* ```y``` - name of y-axis variable
 * ```prediction_data``` - dataset for predicted values
 * ```children``` - prop to reference child chart component (in this case `brushedAreaChart`)
 
@@ -58,7 +58,7 @@ Used for the following charts:
 * ```data``` - dataset for graph
 * ```app_data``` - dataset for logos and app names
 * ```x``` - name of x-axis variable
-* ```y``` - name of x-axis variable
+* ```y``` - name of y-axis variable
 * ```compare``` - value of compare time period (30, 60, 90)
 * ```label_type``` - variable controlling whether each bar is labeled with a number or percent (takes either "Number" of "Percent")
 * ```goals``` - array taking values to set milestone markers on graph
@@ -92,7 +92,7 @@ Used for the following charts:
 * ```account_data``` - dataset for Overview
 * ```app_data``` - dataset for Top 10 view
 * ```x``` - name of x-axis variable
-* ```y``` - name of x-axis variable
+* ```y``` - name of y-axis variable
 * ```compare``` - value of compare time period (30, 60, 90)
 * ```growth``` - boolean controlling whether the graph starts from 0
 * ```detail``` - boolean toggling Overview and Top 10
