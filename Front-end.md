@@ -25,6 +25,9 @@ The dark mode switch is a customized version of [react-switch](https://yarnpkg.c
 * ```setLabel``` - react hook for label switch on barchart
 * ```dateCompare``` -  variable controlling compare period displayed with title
 
+#### Details
+The graphcard is an element set up to read in the title, icon, and appropriate features for each visualization. The title is fed through multiple if statements to conditionally render the select and switch elements, as needed. Finally each visualization is passed in and placed where the `children` prop is set inside the graphcard element.
+
 #### Features
 * **Share Button**
 The share button allows the user to download a screenshot of the selected visualization to their downloads folder and copy it to their clipboard. The user needs to click on the `Share Button` for the download to begin. It uses a third party plug in called ´html2canvas´. For more information about it please reference the [html2canvas documentation](https://html2canvas.hertzen.com/)
