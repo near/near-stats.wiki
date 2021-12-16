@@ -13,6 +13,17 @@ The dark mode switch is a customized version of [react-switch](https://yarnpkg.c
 
 ### Graphcard
 #### Props
+* ```icon``` - path to png file for the title icon
+* ```title``` - title string
+* ```children``` - prop reference child content of the graphcard
+* ```size``` - "full" or "half", determines how much space a card occupies on a traditional computer screen
+* ```setGoals``` - react hook for goals dropdown on brushed area chart
+* ```setMilestones``` - react hook for milestones dropdown on barchart
+* ```setDetail``` - react hook for Overview/Top 10 dropdown on _Total NEAR Accounts by App_
+* ```setDetail1``` - react hook for Overview/Top 10 dropdown on _NEAR Account Growth By App_
+* ```label_type``` - variable controlling label switch on barchart
+* ```setLabel``` - react hook for label switch on barchart
+* ```dateCompare``` -  variable controlling compare period displayed with title
 
 #### Features
 * **Share Button**
