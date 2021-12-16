@@ -14,6 +14,10 @@ The dark mode switch is a customized version of [react-switch](https://yarnpkg.c
 ### Graphcard
 #### Props
 
+#### Features
+* **Share Button**
+The share button allows the user to download a screenshot of the selected visualization to their downloads folder and copy it to their clipboard. The user needs to click on the `Share Button` for the download to begin. It uses a third party plug in called ´html2canvas´. For more information about it please reference the [html2canvas documentation](https://html2canvas.hertzen.com/)
+
 ### Footer
 
 #### Report a Bug
@@ -88,7 +92,7 @@ The graph is built using d3 and leverages `rect` elements to create a stacked ba
 
 * **Milestones** - The milestones dropdown allows the user to add in milestone markers to the graph. The user selects the value they want to set as the milestone from the pre-determined list of values and the corresponding line will be added to the graph. The dropdown is set to allow multiple milestones to be added to the chart
 
-* **Link to Apps** - Apps icons can open a new tab where the user can check the app website. The user needs to click on the app icon next to the name of it to deploy the website.
+* **Link to Apps** - The app icons are linked to the app's corresponding website. The user needs to click on the app icon next to the name of it to deploy the website in a new tab.
 
 ### Area Chart
 Used for the following charts: 
@@ -142,16 +146,12 @@ Used for the following charts:
 #### Data
 * ```data``` - [Source](https://github.com/datacult/near-stats/wiki/API#appsaccountssummary)
 * ```app_data``` - [Source](https://github.com/datacult/near-stats/wiki/API#apps-1)
-The data shows all apps. 
 
 #### Table
-The table is built using [Material-UI v.5.2.4](https://mui.com/)  `Table` component using [this documentation](https://mui.com/components/tables/#main-content). The table consists on two parts, one is the `Total Accounts` column with the total ammount of Accounts next to a growth bar, and the second part is the delta change during 30 and 60 days period of time.
+The table is built using [Material-UI v.5.2.4](https://mui.com/)  `Table` component using this [documentation](https://mui.com/components/tables/#main-content). The component is created using a sortable header that is inserted into the base table in place of the original header row (based on the [Material-UI sort example](https://mui.com/components/tables/#sorting-amp-selecting). The component then leverages the `map()` function to insert rows for each app in the api.
 
 #### Features
-* **Sorting** - Sorting allows the user to order the table based on the number of Total Accounts. The user clicks on the `Total Accounts` header to change the displayed order of the elements. 
-* **Link to Apps** - Apps icons can open a new tab where the user can check the app website. The user needs to click on the app icon next to the name of it to deploy the website.
+* **Sorting** - Sorting allows the user to order the table based on any of the columns. To sort by a specific column, the user clicks on the column name and then can click again to switch from ascending to descending order.
+* **Link to Apps** - The app icons are linked to the app's corresponding website. The user needs to click on the app icon next to the name of it to deploy the website in a new tab.
 
-## Other Functionalities
 
-### Save screenshot
-Save screenshot allows the user to download a capture of the selected visualization. The user needs to click on the `Share Button` for the download to begin. It uses a third party plug in called ´html2canvas´. For more information about it please check out the [documentation](https://html2canvas.hertzen.com/)
