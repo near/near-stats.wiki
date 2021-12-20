@@ -46,25 +46,24 @@ _Note:_ This chart is made up of two components - _brushedAreaChart.js_ and _bru
 
 #### Props
 _brushedAreaChart.js_
-* ```data``` - dataset for actual values
-* ```prediction_data``` - dataset for predicted values
+* ```data``` - dataset for actual values (passed through the children prop of _brushChart.js_)
+* ```prediction_data``` - dataset for predicted values (passed through the children prop of _brushChart.js_)
 * ```x``` - name of x-axis variable
 * ```y``` - name of y-axis variable
 * ```compare``` - value of compare time period in days (30, 60, 90)
 * ```goals``` - array taking values to set goals on graph
-* ```selection``` - array with two elements: the start date of the brush zoom period, and the end date of the brush zoom period 
+* ```selection``` - array with two elements: the start date of the brush zoom period, and the end date of the brush zoom period (passed through the children prop of _brushChart.js_)
 
 _brushChart.js_
 * ```data``` - dataset for actual values
 * ```x``` - name of x-axis variable
 * ```y``` - name of y-axis variable
-* ```prediction_data``` - dataset for predicted values
 * ```children``` - prop to reference child chart component (in this case `brushedAreaChart`)
 
 #### Data
 _Both components are passed the same data_
 * ```data``` - [Source](https://github.com/datacult/near-stats/wiki/API#appsaccountstotal)
-* ```prediction_data``` - The prediction data is calculated in _index.js_ by using a polynomial regression to predict the values 90 days past the latest data point. It maintains the same data structure as the original dataset.
+* ```prediction_data``` - The prediction data is calculated in _brushChart.js_ by using a polynomial regression to predict the values 90 days past the latest data point. It maintains the same data structure as the original dataset.
 
 
 #### Graph
