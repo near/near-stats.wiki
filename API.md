@@ -43,9 +43,9 @@ _Total new accounts per day (cumulative) per app_
 #### Sample Output
 ```json
 [
-{"app":"berry-club","collected_for_day":"2020-11-07T00:00:00.000Z","cumulative_total_accounts":103},
-{"app":"berry-club","collected_for_day":"2020-11-08T00:00:00.000Z","cumulative_total_accounts":156},
-{"app":"berry-club","collected_for_day":"2020-11-09T00:00:00.000Z","cumulative_total_accounts":246}
+{"app":"berry-club","collected_for_day":"2020-11-07T00:00:00.000Z","total_accounts":103},
+{"app":"berry-club","collected_for_day":"2020-11-08T00:00:00.000Z","total_accounts":156},
+{"app":"berry-club","collected_for_day":"2020-11-09T00:00:00.000Z","total_accounts":246}
 ]
 ```
   
@@ -61,8 +61,8 @@ _Total new accounts per day (cumulative), starting from 0 on the ```start``` day
 #### Sample Output
 ```json
 [
-{"app":"berry-club","collected_for_day":"2020-11-07T00:00:00.000Z","cumulative_total_accounts":103},
-{"app":"berry-club","collected_for_day":"2020-11-08T00:00:00.000Z","cumulative_total_accounts":156},
+{"app":"berry-club","collected_for_day":"2020-11-07T00:00:00.000Z","total_accounts":103},
+{"app":"berry-club","collected_for_day":"2020-11-08T00:00:00.000Z","total_accounts":156},
 ]
 ```
 
@@ -112,9 +112,9 @@ _Total new accounts per day_
 #### Sample Output
 ```json
 [
-{"collected_for_day":"2020-07-21T04:00:00.000Z","cumulative_total_accounts":"9"},
-{"collected_for_day":"2020-07-22T04:00:00.000Z","cumulative_total_accounts":"10"},
-{"collected_for_day":"2020-07-23T04:00:00.000Z","cumulative_total_accounts":"17"},
+{"collected_for_day":"2020-07-21T04:00:00.000Z","total_accounts":"9"},
+{"collected_for_day":"2020-07-22T04:00:00.000Z","total_accounts":"10"},
+{"collected_for_day":"2020-07-23T04:00:00.000Z","total_accounts":"17"},
 ]
 ```
 
@@ -129,10 +129,10 @@ _Total new accounts per day (cumulative), starting from 0 on the ```start``` day
 #### Sample Output
 ```json
 [
-{"collected_for_day":"2020-07-21T04:00:00.000Z","cumulative_total_accounts":"0"},
-{"collected_for_day":"2020-07-22T04:00:00.000Z","cumulative_total_accounts":"1"},
-{"collected_for_day":"2020-07-23T04:00:00.000Z","cumulative_total_accounts":"8"},
-{"collected_for_day":"2020-07-24T04:00:00.000Z","cumulative_total_accounts":"13"},
+{"collected_for_day":"2020-07-21T04:00:00.000Z","total_accounts":"0"},
+{"collected_for_day":"2020-07-22T04:00:00.000Z","total_accounts":"1"},
+{"collected_for_day":"2020-07-23T04:00:00.000Z","total_accounts":"8"},
+{"collected_for_day":"2020-07-24T04:00:00.000Z","total_accounts":"13"},
 ]
 ```
 
